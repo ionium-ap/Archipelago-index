@@ -1,4 +1,5 @@
-name = "Manual: Pokemon Conquest"
+name = "Manual_PokemonConquest_Vibraslap03"
+display_name = "Manual: Pokemon Conquest"
 default_url = "https://github.com/vibraslap03/Pokemon_Conquest_Manuals/releases/download/v{{version}}/manual_pokemonconquest_vibraslap03"
 
 [versions]
