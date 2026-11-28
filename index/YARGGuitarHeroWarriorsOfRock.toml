@@ -5,5 +5,4 @@ default_url = "https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-fo
 
 
 [versions]
-"26.10.08" = { url = "https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.10.08/YARGGuitarHeroWorldTour.apworld" }
-"26.09.13" = { url = "https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.09.13/YARGGuitarHeroWarriorsOfRock.apworld" }
+"26.10.8" = { url = "https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.10.08/YARGGuitarHeroWorldTour.apworld" }
