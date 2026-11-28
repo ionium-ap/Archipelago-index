@@ -1,0 +1,9 @@
+meta_description: >-
+  Keep microgame_count within the microgames left after excluded_microgames, mirroring the
+  OptionError in generate_early (__init__.py:208, count > 223 - len(excluded_microgames)).
+"WarioWare: Twisted!":
+  fuzz_constraints:
+    # __init__.py:208 rejects microgame_count > 223 - len(excluded_microgames)
+    - option: microgame_count
+      max_remaining_from: excluded_microgames
+      max_capacity: 223
