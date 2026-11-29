@@ -1,6 +1,10 @@
 name = "Y2ROLL"
 home = "https://discord.com/channels/731205301247803413/1538706800428326923"
 default_url = "https://github.com/josephwhite/Y2ROLL-mods/releases/download/{{version}}/y2roll.apworld"
+disabled = true
 
-[versions]
-"0.0.7" = {}
+[releases]
+"0.0.7" = { min_ap_version = "0.6.8" }
+
+[base.">=0.6.8"]
+disabled = false
