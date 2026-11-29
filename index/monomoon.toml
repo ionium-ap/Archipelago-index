@@ -1,0 +1,6 @@
+name = "MONOMOON"
+home = "https://discord.com/channels/731205301247803413/1575974872171946064"
+default_url = "https://github.com/chickentuna/MonomoonApworld/releases/download/v{{version}}/monomoon.apworld"
+
+[versions]
+"0.1.4" = {}
