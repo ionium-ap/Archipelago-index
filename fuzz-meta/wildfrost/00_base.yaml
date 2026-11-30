@@ -1,0 +1,7 @@
+meta_description: Base game. Tribes Modded Only needs Mod Content with tribes (world.py set_tribes, OptionError), so it gets the built-in Companion Start extension.
+Wildfrost:
+  fuzz_constraints:
+    # world.py:150-155: Modded Only with no tribe-adding Mod Content raises OptionError.
+    - option: tribes
+      if_value: modded_only
+      then: {mod_content: ["Companion Start"]}
