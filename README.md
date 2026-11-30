@@ -82,7 +82,7 @@ We recently created a home to do our Index testing here: https://aptests.ionium.
 > Do **NOT** make demands of apworld authors to cater their apworlds for inclusion in this index.
 
 - We will only accept apworlds that have a stable public URL: For example, a GitHub release artifact, or otherwise a direct link to the `.apworld` file. We will no longer accept apworlds directly into this repo (i.e. local sources).
-- The apworld must not be banned on the Archipelago Discord server for any reason, such as copyright or developer code of conduct violations.
+- The apworld must not be banned on the Archipelago Discord server for any reason, such as copyright or Developer Code of Conduct violations.
 - The apworld must not contain big unknown executable binary blobs or depend on any.
 - The apworld must not contain obvious flaws that will make life difficult for anyone trying to generate large multiworlds. That includes direct usage of the random module, obvious logic flaws, forced interactivity during generation, excessively superlinear increases in generation time with larger worlds or with multiple players of the tested world, or test failures that are deemed problematic.
 - The apworld must not make any use of remote resources during generation. That includes checking the internet for the latest release or similar checks.
