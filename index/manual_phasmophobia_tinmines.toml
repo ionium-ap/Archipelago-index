@@ -1,6 +1,12 @@
 name = "Manual_Phasmophobia_TinMines"
 display_name = "Manual: Phasmophobia"
 home = "https://discord.com/channels/1097532591650910289/1238914721227345990"
+default_url = "https://github.com/TinMines/Phasmophobia-Manual-APWorld-TinMines/releases/download/{{version}}/manual_phasmophobia_tinmines.apworld"
+https://github.com/foo/bar/releases/download/{{version}}/foo.apworld
 
 [versions]
 "0.0.1" = { local = "../apworlds/manual_phasmophobia_tinmines-0.0.1.apworld" }
+"1.1.1" = {}
+
+[releases]
+"1.1.0" = { max_ap_version = "0.6.7" }
