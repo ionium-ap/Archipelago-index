@@ -1,0 +1,35 @@
+meta_description: >-
+  start_mission and start_class are FreeText options that the world validates
+  against its own mission and class names (options.py StartMission.verify and
+  StartClass.verify raise OptionError otherwise). The fuzzer fills FreeText
+  with random characters, so without this every YAML is rejected and no lane
+  tests anything. start_mission stays "random": a named mission is rejected
+  whenever the rolled pool or excluded_missions leaves it out. The modifier
+  rule mirrors generate_early's rejection of
+  minimum_mission_modifiers > maximum_mission_modifiers.
+
+Team Fortress 2 Mann vs Machine:
+  start_mission: random
+  start_class:
+    random: 5
+    Scout: 1
+    Soldier: 1
+    Pyro: 1
+    Demoman: 1
+    Heavy: 1
+    Engineer: 1
+    Medic: 1
+    Sniper: 1
+    Spy: 1
+  fuzz_constraints:
+    # __init__.py _draw_mission_modifiers: "minimum_mission_modifiers (...) is
+    # greater than maximum_mission_modifiers (...)". Keep max >= min.
+    - option: minimum_mission_modifiers
+      if_value: 1
+      then: {maximum_mission_modifiers: random-range-1-3}
+    - option: minimum_mission_modifiers
+      if_value: 2
+      then: {maximum_mission_modifiers: random-range-2-3}
+    - option: minimum_mission_modifiers
+      if_value: 3
+      then: {maximum_mission_modifiers: 3}
