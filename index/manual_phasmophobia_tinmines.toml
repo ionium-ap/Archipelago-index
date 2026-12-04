@@ -8,4 +8,4 @@ default_url = "https://github.com/TinMines/Phasmophobia-Manual-APWorld-TinMines/
 "1.1.1" = {}
 
 [releases]
-"1.1.0" = { max_ap_version = "0.6.7" }
+"0.0.1" = { max_ap_version = "0.6.7" }
