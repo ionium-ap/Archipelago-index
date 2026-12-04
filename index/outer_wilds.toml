@@ -1,6 +1,6 @@
 name = "Outer Wilds"
 home = "https://discord.com/channels/731205301247803413/1462820272012005489"
-default_url = "https://github.com/Ixrec/OuterWildsArchipelagoRandomizer/releases/download/v{{version}}/outer_wilds.apworld"
+default_url = "https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/download/v{{version}}/outer_wilds.apworld"
 
 [versions]
 "0.3.6" = {}
@@ -22,3 +22,5 @@ default_url = "https://github.com/Ixrec/OuterWildsArchipelagoRandomizer/releases
 "1.3.0" = {}
 "1.3.1" = {}
 "1.4.1" = {}
+"1.4.2" = {}
+"1.4.3" = {}
