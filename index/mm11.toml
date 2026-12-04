@@ -1,0 +1,6 @@
+name = "Mega Man 11"
+home = "https://discord.com/channels/731205301247803413/1578320488357433487"
+default_url = "https://github.com/Silvris/Archipelago/releases/download/mm11_{{version}}/mm11.apworld"
+
+[versions]
+"0.1.0" = {}
