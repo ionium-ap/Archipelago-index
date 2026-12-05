@@ -9,3 +9,4 @@ disabled = true
 "0.3.17" = {}
 "0.3.14" = {}
 "0.3.13" = {}
+"0.4.8" = { url = "https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.8/pokemon_bw.apworld" }
