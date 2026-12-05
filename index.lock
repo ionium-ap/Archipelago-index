@@ -1179,6 +1179,9 @@
 "1.1.0" = "828f004177d2a6b04d072490db224c0feba7d6ec67ce92b16f9fae0a707ae31b"
 "1.1.1" = "d8526a25e208707c347acb23f5afc88f66007351e236773891df86da98547b7a"
 
+[manual_magic_the_gathering_sealed_proof_of_concept_makeshift]
+"1.0.0" = "22ee3d78df52074fe7a944b97554896234ce8fff9ad6c55403cc6aca1d701128"
+
 [manual_mariogolfn64sidegames_quickkero]
 "1.0.0" = "4fb21f37210f423b18423c3cb563e5d9a27b18a91146af0c289d2550796b622d"
 
