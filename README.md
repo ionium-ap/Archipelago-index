@@ -82,13 +82,14 @@ We recently created a home to do our Index testing here: https://aptests.ionium.
 > Do **NOT** make demands of apworld authors to cater their apworlds for inclusion in this index.
 
 - We will only accept apworlds that have a stable public URL: For example, a GitHub release artifact, or otherwise a direct link to the `.apworld` file. We will no longer accept apworlds directly into this repo (i.e. local sources).
-- The apworld must not be banned on the Archipelago Discord server for copyright reasons.
+- The apworld must not be banned on the Archipelago Discord server for any reason, such as copyright or Developer Code of Conduct violations.
 - The apworld must not contain big unknown executable binary blobs or depend on any.
-- The apworld must not contain obvious flaws that will make life difficult for anyone trying to generate large multiworlds. That includes direct usage of the random module, obvious logic flaws, forced interactivity during generation, or test failures that are deemed problematic.
+- The apworld must not contain obvious flaws that will make life difficult for anyone trying to generate large multiworlds. That includes direct usage of the random module, obvious logic flaws, forced interactivity during generation, or excessively superlinear increases in generation time with larger worlds or with multiple players of the tested world.
 - The apworld must not make any use of remote resources during generation. That includes checking the internet for the latest release or similar checks.
 - The apworld must not require a ROM to generate.
 - The apworld must pass all core unit tests.
-- The generation failure rate calculated using Eijebong's [fuzzer](https://github.com/ionium-ap/Archipelago-fuzzer) must be below 1% (not counting `OptionError`s).
+- The `world_version` in the apworld's manifest (`archipelago.json`) should match the version number being added to the index.
+- The generation failure rate calculated using our fork of Eijebong's [fuzzer](https://github.com/ionium-ap/Archipelago-fuzzer) must be below 1% (not counting `OptionError`s) in each of the fuzz variants. A higher failure rate in the default variant can be overlooked if it looks to be caused only by a restrictive start.
   - To help removing failures that would be considered restrictive starts, those rates will be calculated with a second [world](https://github.com/ionium-ap/empty-apworld) present that has 100 free locations. Any failures that remain may indicate a logic issue.
   - To help check for other logical issues that could prevent multiworlds from generating, we will also be checking against the following Fuzzer tests. These must fall within the 1% rule:
     - GERpocalypse, checks for issues with Generic Entrance Randomization (GER). See AP docs for more information:  [Entrance Rando](https://github.com/ArchipelagoMW/Archipelago/blob/main/docs/entrance%20randomization.md)
