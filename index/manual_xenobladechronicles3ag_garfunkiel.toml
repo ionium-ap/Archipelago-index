@@ -1,0 +1,7 @@
+name = "Manual_XenobladeChronicles3AG_Garfunkiel"
+display_name = "Manual: Xenoblade Chronicles 3: Archsage's Gauntlet"
+home = "https://github.com/Garfunkiel/Manual-XenobladeChronicles3AG-Garfunkiel"
+default_url = "https://github.com/Garfunkiel/Manual-XenobladeChronicles3AG-Garfunkiel/releases/download/{{version}}/manual_xenobladechronicles3ag_garfunkiel.apworld"
+
+[versions]
+"2.0.0" = {}
