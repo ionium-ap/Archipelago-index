@@ -1,0 +1,7 @@
+name = "Manual_XC3UMRush_Jetlesse"
+display_name = "Manual: Xenoblade Chronicles 3: Unique Monster Rush"
+home = "https://discord.com/channels/1097532591650910289/1565536186611539999"
+default_url = "https://github.com/jetlesse/Manual-XC3-UMRush/releases/download/v{{version}}/manual_xc3umrush_jetlesse.apworld"
+
+[versions]
+"0.2.1" = {}
