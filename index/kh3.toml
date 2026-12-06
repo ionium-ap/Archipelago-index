@@ -1,0 +1,7 @@
+name = "Kingdom Hearts 3"
+home = "https://discord.com/channels/731205301247803413/1550101065834168330"
+default_url = "https://github.com/ashandarei/KH3APWorld/releases/tag/{{version}}/<game.apworld>"
+
+
+[versions]
+"2.0.2" = {}
