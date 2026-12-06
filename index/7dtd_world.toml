@@ -1,4 +1,4 @@
-name = "7 Days to Die"
+name = "7 Days To Die"
 home = "https://discordapp.com/channels/1085716850370957462/1384594795951030425"
 default_url = "https://github.com/OrcThrowman/7-Days-to-Die-AP/releases/download/{{version}}/7dtd_world.apworld"
 tags = ["ad"]
