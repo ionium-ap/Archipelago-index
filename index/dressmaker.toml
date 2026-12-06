@@ -1,0 +1,6 @@
+name = "Dressmaker"
+home = "https://discord.com/channels/731205301247803413/1554304467829002310"
+default_url = "https://github.com/Cocoayashi/DressmakerArchipelago/releases/download/v{{version}}/dressmaker.apworld"
+
+[versions]
+"1.0.0" = {}
