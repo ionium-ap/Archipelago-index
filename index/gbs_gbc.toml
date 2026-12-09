@@ -2,5 +2,5 @@ name = "GB Studio - GameBoy Color Template Game"
 home = "https://discord.com/channels/731205301247803413/1572779991421157558"
 
 [versions]
-"1.0.0" = { url = "https://github.com/Grenhunterr/GBS-GBC-AP/releases/download/v1/gbs_gbc.apworld" }
+# "1.0.0" = { url = "https://github.com/Grenhunterr/GBS-GBC-AP/releases/download/v1/gbs_gbc.apworld" }
 "1.1.0" = { url = "https://github.com/Grenhunterr/GBS-GBC-AP/releases/download/v1.1.0/gbs_gbc.apworld" }
