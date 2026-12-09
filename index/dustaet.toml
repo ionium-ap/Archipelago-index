@@ -1,0 +1,7 @@
+name = "DustAET"
+display_name = "Dust: An Elysian Tale"
+home = "https://discord.com/channels/731205301247803413/1372600130183626764"
+default_url = "https://github.com/jonloveslegos/Archipelago/releases/download/dust-{{version}}/dustaet.apworld"
+
+[versions]
+"1.0.2" = {}
