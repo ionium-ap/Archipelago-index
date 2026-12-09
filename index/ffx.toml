@@ -1,0 +1,6 @@
+name = "Final Fantasy X"
+display_name = "Final Fantasy X HD Remaster"
+default_url = "https://github.com/FFX-AP/Archipelago/releases/download/v{{version}}/ffx.apworld"
+
+[versions]
+"0.10.0" ={}
