@@ -4,3 +4,4 @@ default_url = "https://github.com/SsL2727/mkds-archipelago/releases/download/{{v
 
 [versions]
 "0.27.2" = {}
+"0.28.0" = {}
