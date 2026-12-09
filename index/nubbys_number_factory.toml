@@ -1,0 +1,6 @@
+name = "Nubby's Number Factory"
+home = "https://github.com/SsL2727/nubbys-number-factory-archipelago"
+default_url = "https://github.com/SsL2727/nubbys-number-factory-archipelago/releases/download/v{{version}}/nubbys_number_factory.apworld"
+
+[versions]
+"1.4.0" = {}
