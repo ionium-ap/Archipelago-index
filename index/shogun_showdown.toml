@@ -1,0 +1,6 @@
+name = "Shogun Showdown"
+home = "https://github.com/TRRT004/Shugun_Showdown_Archipelago"
+default_url = "https://github.com/TRRT004/Shugun_Showdown_Archipelago/releases/download/v{{version}}/shogun_showdown.apworld"
+
+[versions]
+"0.1.3" = {}
