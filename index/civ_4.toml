@@ -1,2 +1,6 @@
 name = "Civilization IV"
 home = "https://discord.com/channels/731205301247803413/1326231506682904576"
+default_url = "https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/{{version}}/civ_4.apworld"
+
+[versions]
+"0.5.1-Beta" = {}
