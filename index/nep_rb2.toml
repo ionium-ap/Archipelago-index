@@ -3,4 +3,4 @@ home = "https://discord.com/channels/731205301247803413/1503989647863189535"
 default_url = "https://github.com/Veloalopus/Archipelago_Neptunia_Rebirth_Trilogy/releases/download/{{version}}/nep_rb2.apworld"
 
 [versions]
-"v0.2.0" = {}
+"v0.2.1" = {}
