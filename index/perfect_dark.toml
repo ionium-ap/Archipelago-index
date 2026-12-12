@@ -1,0 +1,7 @@
+name = "Perfect Dark"
+home = "https://discord.com/channels/1085716850370957462/1252399497502392361"
+default_url = "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v{{version}}/perfect_dark.apworld"
+tags = ["ad"]
+
+[versions]
+"0.8.0" = {}
