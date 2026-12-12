@@ -1,0 +1,42 @@
+Turok 2:
+  # This cannot collide with starting_levels
+  excluded_levels: []
+  
+  fuzz_constraints:
+      # If no Primagen goal, then force a level goal so there is a goal at all
+      - option: primagen_goal
+        if_value: none
+        then:
+          level_goal: random-range-1-6
+
+      # There must be at least one starting level
+      - option: starting_levels
+        ensure_any:
+          - "Random"
+          - "RandomEarly"
+          - "RandomLate"
+          - "Port of Adia"
+          - "River of Souls"
+          - "Death Marshes"
+          - "Lair of the Blind Ones"
+          - "Hive of the Mantids"
+          - "Primagen's Lightship"
+      
+      # There is a max of 6 levels
+      - sum_cap:
+          - starting_levels
+          - excluded_levels
+        max_capacity: 6
+        
+      # If the torpedo launcher can't be skipped, do not exclude it
+      - option: level_4_skip_torpedo_launcher
+        if_value: 'false'
+        then_exclude:
+          excluded_weapons: ["Torpedo Launcher"]
+      
+      # If weapon barriers are used, don't exclude weapons
+      # The weapon-barrier-settings OptionDict isn't randomized in the fuzzer, and defaults to 12/19 weapons required
+      - option: use_weapon_barriers
+        if_value: 'true'
+        then:
+          excluded_weapons: []
