@@ -1,5 +1,5 @@
 name = "Monster Sanctuary"
-home = "https://github.com/OnlyLeafeon/MonsterSanctuaryAP"
+home = "https://discord.com/channels/731205301247803413/1096278752142577684"
 default_url = "https://github.com/OnlyLeafeon/MonsterSanctuaryAP/releases/download/v{{version}}/monster_sanctuary.apworld"
 
 [versions]
