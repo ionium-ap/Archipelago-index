@@ -23,9 +23,8 @@ Turok 2:
           - "Primagen's Lightship"
       
       # There is a max of 6 levels
-      - sum_cap:
-          - starting_levels
-          - excluded_levels
+      - option: starting_levels
+        max_remaining_from: excluded_levels
         max_capacity: 6
         
       # If the torpedo launcher can't be skipped, do not exclude it
