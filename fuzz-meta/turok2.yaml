@@ -34,7 +34,7 @@ Turok 2:
         then_exclude:
           excluded_weapons: ["Torpedo Launcher"]
       
-      # If weapon barriers re used, don't exclude weapons
+      # If weapon barriers are used, don't exclude weapons
       # The weapon-barrier-settings OptionDict isn't randomized in the fuzzer, and defaults to 12/19 weapons required
       - option: use_weapon_barriers
         if_value: 'true'
