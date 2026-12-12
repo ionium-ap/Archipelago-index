@@ -1221,6 +1221,9 @@
 [manual_mhrisehub_axxroy]
 "2.0.1+repacked2" = "e55326f87dda6ae5de0bd68e062f5c449b09343d608cab8288e2ef7da28ec7c0"
 
+[manual_mhwildsquests_evoker]
+"1.2.1" = "63b0fe7e40a89b9a04dafe851f611df6ea55be7d54bd792aac6fb6b7d7568414"
+
 [manual_mkwii_magnetico]
 "0.0.1+magnetico" = "731b011dd0c6efbcb01851fd8d4653c1a06dd7ae5828aa596e4bb7ac927e80f6"
 
