@@ -6,3 +6,4 @@ default_url = "https://github.com/FlySniper/Archipelago/releases/download/wargro
 "1.1.6" = {}
 "1.1.11" = {}
 "1.1.14" = { url = "https://github.com/FlySniper/Archipelago/releases/download/wargroove2-1.1.13/wargroove2.apworld" }
+"1.1.15" = {}
