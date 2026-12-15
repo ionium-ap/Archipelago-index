@@ -1,0 +1,6 @@
+name = "n-Puzzle"
+home = "https://discord.com/channels/731205301247803413/1577966474746794034"
+default_url = "https://github.com/blitzashspear/ap-n-puzzle/releases/download/release-{{version}}/n_puzzle.apworld"
+
+[versions]
+"1.1.0" = {}

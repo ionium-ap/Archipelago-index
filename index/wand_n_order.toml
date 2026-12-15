@@ -1,0 +1,7 @@
+name = "Wand And Order"
+display_name = "Wand & Order: Tidy up the magic shop!"
+home = "https://discord.com/channels/731205301247803413/1576780037108142253"
+default_url = "https://github.com/SWCreeperKing/WandNPelago/releases/download/v{{version}}/wand_n_order.apworld"
+
+[versions]
+"0.1.0" = {}

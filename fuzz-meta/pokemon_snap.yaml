@@ -1,0 +1,4 @@
+Pokemon Snap:
+  fuzz_constraints:
+    - option: rainbow_cloud_unlocks
+      ensure_any: [Pokemon Pictures, Sign Pictures, PKMN Report Count, PKMN Report Score, _All, _Random]
