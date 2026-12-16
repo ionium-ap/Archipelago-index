@@ -1,6 +1,7 @@
 name = "Manual_Mario & Sonic At the Olympic Winter Games (DS)_Brassbeat"
 display_name = "Manual: Mario & Sonic at the Olympic Winter Games (DS)"
 home = "https://github.com/brassbeat/ManualMario-Sonic2010ds"
-default_url = "https://github.com/brassbeat/ManualMario-Sonic2010ds/releases/download/{{version}}/manual_mario-sonic2010ds_brassbeat.apworld"
+default_url = "https://github.com/brassbeat/ManualMario-Sonic2010ds/releases/download/v{{version}}/manual_mario-sonic2010ds_brassbeat.apworld"
+
 [versions]
 "0.1.0" = {}
