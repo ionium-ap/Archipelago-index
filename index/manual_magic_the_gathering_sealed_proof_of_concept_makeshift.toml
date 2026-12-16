@@ -1,0 +1,6 @@
+name = "Manual_Magic the Gathering Sealed_Makeshift"
+display_name = "Manual: Magic the Gathering Sealed"
+home = "https://discord.com/channels/1097532591650910289/1099332420274225262"
+
+[versions]
+"1.0.0" = { url = "https://github.com/makeshift715/Magic-the-Gathering-Archipelago-Manual/releases/download/Proof_of_Concept/manual_magic_the_gathering_sealed_makeshift.apworld" }

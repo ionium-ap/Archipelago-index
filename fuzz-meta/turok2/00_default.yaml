@@ -1,0 +1,39 @@
+Turok 2:
+  # __init__.py:119 rejects starting levels that are also excluded; the fuzz cannot express
+  # that cross-option rule, so excluded levels are left empty here (see excluded-levels.yaml).
+  excluded_levels: []
+
+  fuzz_constraints:
+    # __init__.py:81 - no goal at all
+    - option: primagen_goal
+      if_value: none
+      then:
+        level_goal: random-range-1-6
+
+    # __init__.py:104 - at least one starting level
+    - option: starting_levels
+      ensure_any:
+        - "Random"
+        - "RandomEarly"
+        - "RandomLate"
+        - "Port of Adia"
+        - "River of Souls"
+        - "Death Marshes"
+        - "Lair of the Blind Ones"
+        - "Hive of the Mantids"
+        - "Primagen's Lightship"
+
+    # __init__.py:114 - at most 6 starting levels (9 possible entries). Pairing each random
+    # entry with one specific level keeps the list at 6 or fewer.
+    - option: starting_levels
+      mutually_exclusive: ["Random", "Port of Adia"]
+    - option: starting_levels
+      mutually_exclusive: ["RandomEarly", "Death Marshes"]
+    - option: starting_levels
+      mutually_exclusive: ["RandomLate", "Primagen's Lightship"]
+
+    # __init__.py:130 - weapon barriers need randomized weapons
+    - option: randomize_weapons
+      if_value: 'false'
+      then:
+        use_weapon_barriers: 'false'
