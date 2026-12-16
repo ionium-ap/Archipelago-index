@@ -1,8 +1,6 @@
 name = "Ender Lilies"
 home = "https://discord.com/channels/731205301247803413/1093030832886792242"
-# Missing indirect conditions, submits different items/locations number to the pool
-disabled = true
+default_url = "https://github.com/Trexounay/EnderLilies.Archipelago/releases/tag/enderlilies-v{{version}}/<game.apworld>"
 
 [versions]
-"0.8.0" = { url = "https://github.com/Trexounay/EnderLilies.Archipelago/releases/download/v0.8/enderlilies.apworld" }
-
+"0.8" = {}
