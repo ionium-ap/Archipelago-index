@@ -1,0 +1,73 @@
+meta_description: >-
+  Constrains dependent Kirby & The Amazing Mirror option pairs that otherwise
+  raise OptionError before generation starts: disabling ability_gating requires
+  random_starting_abilities to be 0, and maximum_health must be at least
+  minimum_health (1..10). All other options stay unconstrained.
+
+triggers:
+  - option_category: Kirby & The Amazing Mirror
+    option_name: ability_gating
+    option_result: "false"
+    options:
+      Kirby & The Amazing Mirror:
+        random_starting_abilities: 0
+  - option_category: Kirby & The Amazing Mirror
+    option_name: minimum_health
+    option_result: 1
+    options:
+      Kirby & The Amazing Mirror:
+        maximum_health: random-range-1-10
+  - option_category: Kirby & The Amazing Mirror
+    option_name: minimum_health
+    option_result: 2
+    options:
+      Kirby & The Amazing Mirror:
+        maximum_health: random-range-2-10
+  - option_category: Kirby & The Amazing Mirror
+    option_name: minimum_health
+    option_result: 3
+    options:
+      Kirby & The Amazing Mirror:
+        maximum_health: random-range-3-10
+  - option_category: Kirby & The Amazing Mirror
+    option_name: minimum_health
+    option_result: 4
+    options:
+      Kirby & The Amazing Mirror:
+        maximum_health: random-range-4-10
+  - option_category: Kirby & The Amazing Mirror
+    option_name: minimum_health
+    option_result: 5
+    options:
+      Kirby & The Amazing Mirror:
+        maximum_health: random-range-5-10
+  - option_category: Kirby & The Amazing Mirror
+    option_name: minimum_health
+    option_result: 6
+    options:
+      Kirby & The Amazing Mirror:
+        maximum_health: random-range-6-10
+  - option_category: Kirby & The Amazing Mirror
+    option_name: minimum_health
+    option_result: 7
+    options:
+      Kirby & The Amazing Mirror:
+        maximum_health: random-range-7-10
+  - option_category: Kirby & The Amazing Mirror
+    option_name: minimum_health
+    option_result: 8
+    options:
+      Kirby & The Amazing Mirror:
+        maximum_health: random-range-8-10
+  - option_category: Kirby & The Amazing Mirror
+    option_name: minimum_health
+    option_result: 9
+    options:
+      Kirby & The Amazing Mirror:
+        maximum_health: random-range-9-10
+  - option_category: Kirby & The Amazing Mirror
+    option_name: minimum_health
+    option_result: 10
+    options:
+      Kirby & The Amazing Mirror:
+        maximum_health: random-range-10-10

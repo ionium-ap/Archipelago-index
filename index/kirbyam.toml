@@ -1,0 +1,10 @@
+name = "Kirby & The Amazing Mirror"
+home = "https://discord.com/channels/731205301247803413/1282157351402602570"
+default_url = "https://github.com/hasherwi/Archipelago-kirbyam/releases/download/kirbyam-v{{version}}/kirbyam.apworld"
+disabled = true
+
+[releases]
+"1.0.0" = { min_ap_version = "0.6.8" }
+
+[base.">=0.6.8"]
+disabled = false
