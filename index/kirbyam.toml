@@ -4,7 +4,7 @@ default_url = "https://github.com/hasherwi/Archipelago-kirbyam/releases/download
 disabled = true
 
 [releases]
-"1.0.0" = { min_ap_version = "0.6.8" }
+"1.0.1" = { min_ap_version = "0.6.8" }
 
 [base.">=0.6.8"]
 disabled = false
