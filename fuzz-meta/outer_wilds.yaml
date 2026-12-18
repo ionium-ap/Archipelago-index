@@ -17,15 +17,17 @@ Outer Wilds:
     - option: spawn
       if_value: random_non_vanilla
       then: {shuffle_spacesuit: "false"}
-    - option: dlc_only
-      if_value: "true"
-      then: {shuffle_spacesuit: "false"}
-
     # Stranger spawn requires the DLC and spacesuit false
     - option: spawn
       if_value: stranger
       then: {enable_eote_dlc: "true", shuffle_spacesuit: "false"}
-
+    
+    # DLC only requires spacesuit. Split translator doesn't do anything,
+    # but will fail generation if early translator
+    - option: dlc_only
+      if_value: "true"
+      then: {shuffle_spacesuit: "false", split_translator: "false"}
+    
     # deep_bramble spawn requires Forgotten Castaways and spacesuit false
     - option: spawn
       if_value: deep_bramble
@@ -48,3 +50,16 @@ Outer Wilds:
     - option: goal
       if_value: echoes_of_the_eye
       then: {enable_eote_dlc: "true"}
+    
+    # Generation will fail with stranger spawn and early split translator
+    - option: split_translator
+      if_value: "true"
+      then: {early_key_item: any}
+
+    # Early signalscope only works with deep_bramble spawn
+    - option: early_key_item
+      if_value: signalscope
+      then:
+        spawn: deep_bramble
+        enable_fc_mod: "true"
+        shuffle_spacesuit: "false"
