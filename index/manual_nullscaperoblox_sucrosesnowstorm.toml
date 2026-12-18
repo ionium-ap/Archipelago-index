@@ -1,5 +1,5 @@
 name = "Manual_NullscapeROBLOX_sucrosesnowstorm"
-display_name = "Manual: Nullscape (ROBLOX)"
+display_name = "Manual: Nullscape"
 home = "https://discord.com/channels/1097532591650910289/1478883336146518118"
 default_url = "https://github.com/sucrosesnowstorm/manual_nullscaperoblox_sucrosesnowstorm/releases/download/v{{version}}/manual_nullscaperoblox_sucrosesnowstorm.apworld"
 
@@ -8,3 +8,4 @@ default_url = "https://github.com/sucrosesnowstorm/manual_nullscaperoblox_sucros
 "0.0.2" = { url = "https://github.com/sucrosesnowstorm/manual_nullscaperoblox_sucrosesnowstorm/releases/download/loveandvoid-v0.0.2/manual_nullscaperoblox_sucrosesnowstorm-0.0.2.apworld" }
 "1.1.2" = {}
 "2.0.4" = {}
+"2.0.5" = {}
