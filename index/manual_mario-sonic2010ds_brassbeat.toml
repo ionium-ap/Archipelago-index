@@ -4,4 +4,4 @@ home = "https://github.com/brassbeat/ManualMario-Sonic2010ds"
 default_url = "https://github.com/brassbeat/ManualMario-Sonic2010ds/releases/download/v{{version}}/manual_mario-sonic2010ds_brassbeat.apworld"
 
 [versions]
-"0.1.3" = {}
+"0.1.4" = {}
