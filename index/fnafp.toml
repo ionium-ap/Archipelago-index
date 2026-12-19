@@ -1,0 +1,6 @@
+name = "Five Nights at Freddy's Pentalogy"
+home = "https://discord.com/channels/731205301247803413/1516767551026102322"
+default_url = "https://github.com/EmpressMango/Archipelago-FNaFP/releases/download/V{{version}}/fnafp.apworld"
+
+[versions]
+"0.1.2" = {}
