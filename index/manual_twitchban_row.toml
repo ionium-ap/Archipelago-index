@@ -1,0 +1,5 @@
+name = "Manual_TwitchBan_row"
+display_name = "Manual: Twitch Ban"
+
+[versions]
+"0.0.2" = { url = "https://github.com/row-row-row/IRLArchipelagos/releases/download/TwitchChatBanv0.0.2/manual_twitchban_row.apworld" }

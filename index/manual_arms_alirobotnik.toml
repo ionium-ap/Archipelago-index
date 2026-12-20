@@ -1,0 +1,6 @@
+name = "Manual_ARMS_AliRobotnik"
+display_name = "Manual: ARMS"
+home = "https://github.com/AliRobotnik/ARMS-Archipelago-Manual"
+
+[versions]
+"1.0.0" = { url = "https://github.com/AliRobotnik/ARMS-Archipelago-Manual/releases/download/V1.0.0/manual_arms_alirobotnik.apworld" }

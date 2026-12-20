@@ -9,3 +9,4 @@ default_url = "https://github.com/LuxMake/Archipelago-KHDDD/releases/download/{{
 
 [releases]
 "0.0.7" = { url = "https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.7.1/khddd.apworld", min_ap_version = "0.6.8" }
+"0.0.7+0.7.2" = { url = "https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.7.2/khddd.apworld", min_ap_version = "0.6.8" }
