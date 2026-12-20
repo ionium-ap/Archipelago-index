@@ -13,9 +13,17 @@ CrossCode:
       then:
         quest_rando: 'true'
     - option: goal
+      if_value: "facility_x"
+      then:
+        quest_rando: 'true'
+    - option: goal
       if_value: "diorbis"
       then:
         enable_dlc: 'true'
+    - option: consumable_weight
+      if_value: 0
+      then:
+        drop_weight: 1
   triggers:
     - option_category: CrossCode
       option_name: enable_dlc
