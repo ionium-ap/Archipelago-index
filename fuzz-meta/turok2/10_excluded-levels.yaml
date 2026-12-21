@@ -1,0 +1,42 @@
+Turok 2:
+  # Covers excluded levels. Starting levels are a single random pick, so they can never
+  # name a level that is also excluded (__init__.py:119).
+  starting_levels: ["RandomEarly"]
+
+  fuzz_constraints:
+    # __init__.py:114 - starting (1) + excluded must fit in 6 levels: cap excluded at 5 entries
+    - option: excluded_levels
+      mutually_exclusive: ["Random", "Port of Adia"]
+    - option: excluded_levels
+      mutually_exclusive: ["RandomEarly", "River of Souls"]
+    - option: excluded_levels
+      mutually_exclusive: ["RandomLate", "Death Marshes"]
+    - option: excluded_levels
+      mutually_exclusive: ["Lair of the Blind Ones", "Hive of the Mantids"]
+
+    # __init__.py:109 - level goal must fit in the levels left after exclusions
+    - option: level_goal
+      max_remaining_from: excluded_levels
+      max_capacity: 6
+    # The cap above runs before mutually_exclusive trims excluded_levels, and can go negative
+    - option: level_goal
+      if_value: -1
+      then: {level_goal: 0}
+    - option: level_goal
+      if_value: -2
+      then: {level_goal: 0}
+    - option: level_goal
+      if_value: -3
+      then: {level_goal: 0}
+
+    # __init__.py:81 - no goal at all
+    - option: level_goal
+      if_value: 0
+      then:
+        primagen_goal: defeat
+
+    # __init__.py:130 - weapon barriers need randomized weapons
+    - option: randomize_weapons
+      if_value: 'false'
+      then:
+        use_weapon_barriers: 'false'
