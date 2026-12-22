@@ -1,0 +1,7 @@
+name = "Museologist Tidy Up the Museum"
+display_name = "Museologist: Tidy Up the Museum!"
+home = "https://discord.com/channels/731205301247803413/1584844725226049587"
+default_url = "https://github.com/SWCreeperKing/Musepelago/releases/download/v{{version}}/museologist.apworld"
+
+[versions]
+"0.1.0" = {}
