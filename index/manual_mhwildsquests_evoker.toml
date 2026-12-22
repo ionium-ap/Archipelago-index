@@ -1,0 +1,7 @@
+display_name = "Manual: Monster Hunter Wilds (Optional Quests based)"
+name = "Manual_MHWildsQuests_Evoker"
+home = "https://discord.com/channels/1097532591650910289/1492996864214044832"
+default_url = "https://github.com/Ung-W/MHWilds-Manual-AP/releases/download/v{{version}}/manual_mhwildsquests_evoker.apworld"
+
+[versions]
+"1.2.1" = {}

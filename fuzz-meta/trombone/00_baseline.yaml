@@ -34,18 +34,18 @@ Trombone Champ:
     then:
       max_diff: random-range-3-10
   # make sure initial rating is not below goal rating
-  - option: rating
+  - option: rating_start
     if_value: 3
     then:
-      initial_rating: 3
-  - option: rating
+      rating: 3
+  - option: rating_start
     if_value: 2
     then:
-      initial_rating: random-range-2-3
-  - option: rating
+      rating: random-range-2-3
+  - option: rating_start
     if_value: 1
     then:
-      initial_rating: random-range-1-3
+      rating: random-range-1-3
   # ensure all 10 difficulties have at least one track from the base game that is not stream-unsafe not excluded
   # NOTE: no elegant way to just prevent values being used, instead looks for one specific value and excludes another per difficulty
   - option: removed_tracks
@@ -78,3 +78,10 @@ Trombone Champ:
   - option: removed_tracks
     if_selected: "Sailor's Hornpipe"
     must_exclude: ["Eine (CHAMP MIX)"]
+  trap_flip: 0
+  trap_deaf: 0
+  trap_mute: 0
+  trap_hide: 0
+  trap_breath: 0
+  trap_warble: 0
+  trap_warp: 0
