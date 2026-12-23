@@ -1,0 +1,6 @@
+name = "Viva Pinata: Trouble in Paradise"
+home = "https://discord.com/channels/731205301247803413/1387385089561853963"
+default_url = "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/download/v{{version}}-alpha/vp_tip.apworld"
+
+[versions]
+"0.0.4" = {}
