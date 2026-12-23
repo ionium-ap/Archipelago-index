@@ -5,6 +5,7 @@ disabled = true
 
 [releases]
 "0.0.7" = { min_ap_version = "0.6.8" }
+"0.0.8" = { min_ap_version = "0.6.8" }
 
 [base.">=0.6.8"]
 disabled = false
