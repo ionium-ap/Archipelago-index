@@ -1,28 +1,33 @@
 Animal Crossing:
   villager_blacklist: []
-  
-  # favor_pools * favors_per_pool cannot exceed 100
+
+  # favor_pools.py:24-32: Favor Pools x Favors per Pool over 100 is an OptionError (when neither is random).
+  # Both within 1-10 keeps the product at most 100 and covers every layout in between.
   favor_pools: random-range-1-10
   favors_per_pool: random-range-1-10
-  
+
   fuzz_constraints:
-    - option: loansanity
+    - option: loansanity          # goal.py:21
       if_value: 'false'
       then_exclude:
         goal: ["Statue"]
-    - option: museumsanity
+    - option: museumsanity        # goal.py:23
       if_value: 'false'
       then_exclude:
         goal: ["Museum"]
-    - option: catalogsanity
+    - option: catalogsanity       # goal.py:25
       if_value: 'false'
       then_exclude:
         goal: ["Catalog"]
-    - option: goal
+    - option: radiosanity         # goal.py:27
+      if_value: 'false'
+      then_exclude:
+        goal: ["Music"]
+    - option: goal                # goal.py:19
       if_value: []
       then:
         goal: random # rolls a random valid goal
-    - option: museumsanity
+    - option: museumsanity        # museumsanity.py:69
       if_value: 'true'
       then:
         bug_checks: # museumsanity requires 1 of bug, fish, or fossil checks, so just force this one on
