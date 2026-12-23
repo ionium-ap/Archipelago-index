@@ -52,4 +52,4 @@ meta_description: >-
     # goals.py validate_goals: Pick and Mix needs at least one goal (only read when goal is
     # pick_and_mix).
     - option: pick_and_mix_goals
-      ensure_any: [defeat_otto]
+      ensure_any: ["Defeat Otto"]
