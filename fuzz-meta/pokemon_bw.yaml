@@ -1,0 +1,47 @@
+meta_description: >-
+  Keeps pokemon_bw's ExtendedOptionCounter options inside the per-key bounds
+  (individual_min_max) and min<=max pairs (min_max_pairs) that the world checks in
+  data/common_options.py ExtendedOptionCounter.verify(). The fuzzer can't see those
+  bounds and rolls every key 0-1000, so nearly every YAML was rejected. Each key
+  stays random within the range the world accepts.
+Pokemon Black and White:
+  # options/encounter.py PokemonRandomizationAdjustments.individual_min_max
+  pokemon_randomization_adjustments:
+    Stats leniency: random-range-0-1530
+    Rare encounters threshold: random-range-1-100
+    Overpowered threshold: random-range-200-1530
+    Underpowered threshold: random-range-200-1530
+    Force threshold: random-range-1-100
+  # options/stats.py StatsRandomizationAdjustments: individual_min_max, and min_max_pairs
+  # (split each min/max pair at a midpoint so minimum <= maximum always holds)
+  stats_randomization_adjustments:
+    Stats total minimum: random-range-6-768
+    Stats total maximum: random-range-768-1530
+    Level up evo weight: random-range-0-99
+    Maximum evo level: random-range-10-100
+    Catch rates minimum: random-range-3-129
+    Catch rates maximum: random-range-129-255
+    Levelup moves amount minimum: random-range-1-11
+    Levelup moves amount maximum: random-range-11-22
+  # options/moves.py MoveDataRandomizationAdjustments: individual_min_max, and min_max_pairs
+  move_data_randomization_adjustments:
+    Move power minimum: random-range-5-127
+    Move power maximum: random-range-127-250
+    Accuracy minimum: random-range-5-52
+    Accuracy maximum: random-range-52-100
+    PP minimum: random-range-1-125
+    PP maximum: random-range-125-250
+    Normal type probability: random-range-10-90
+  # options/sanity.py Dexcountsanity.individual_min_max
+  dexcountsanity:
+    Maximum: random-range-0-649
+    Steps: random-range-1-649
+    Leniency: random-range-0-648
+  # options/__init__.py ModifyLevels.verify(): modes must be 0/1/2 and each value within that
+  # mode's range. This option doesn't resolve random-range strings, so it is pinned to one
+  # non-trivial setting (Multiply 150 % for trainers, Add +5 for wild) that the world accepts.
+  modify_levels:
+    Trainer mode: 0
+    Trainer value: 150
+    Wild mode: 1
+    Wild value: 5
