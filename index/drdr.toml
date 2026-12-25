@@ -1,6 +1,7 @@
 name = "Dead Rising Deluxe Remaster"
-home = "https://github.com/Str8UpWHITE64/DRAP"
+home = "https://discord.com/channels/1085716850370957462/1443984282656968914"
 default_url = "https://github.com/Str8UpWHITE64/DRAP/releases/download/{{version}}/drdr.apworld"
+tags = ["ad"]
 
 [versions]
 "1.1.1" = {}
