@@ -1,0 +1,6 @@
+name = "Duskfade"
+home = "https://github.com/Zyrumi/duskfade-randomizer"
+default_url = "https://github.com/Zyrumi/duskfade-randomizer/releases/download/v{{version}}/duskfade.apworld"
+
+[versions]
+"0.7.1-beta" = {}
