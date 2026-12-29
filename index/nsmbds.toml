@@ -7,3 +7,4 @@ default_url = "https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/relea
 "0.5.1" = {}
 "0.5.2" = {}
 "0.5.3" = {}
+"0.6.2" = { url = "https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/download/nsmbds-v0.6.2/nsmbds.apworld" }
