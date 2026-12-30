@@ -1,0 +1,10 @@
+name = "Alabaster Dawn"
+home = "https://discord.com/channels/731205301247803413/1487693744177152030"
+default_url = "https://github.com/Satisha10/AlabasterDawnAPClient/releases/download/v{{version}}/alabaster_dawn.apworld"
+disabled = true
+
+[releases]
+"0.3.3" = { min_ap_version = "0.6.8" }
+
+[base.">=0.6.8"]
+disabled = false

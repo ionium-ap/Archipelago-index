@@ -6,3 +6,6 @@ default_url = "https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/download
 "0.1.1-alpha" = {}
 "0.2.0-alpha" = {}
 "0.3.0" = {}
+"0.4.1" = {}
+# KitLemonfoot has requested that either they are the one to new versions of MIUU to this index
+# or at least that they are asked first and approve that the update be added.

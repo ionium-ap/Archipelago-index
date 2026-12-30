@@ -1,0 +1,6 @@
+name = "BATTLETECH"
+home = "https://discord.com/channels/731205301247803413/1528548047884128366"
+default_url = "https://github.com/YoshiMCF/BattleTechArchipelago/releases/download/{{version}}/battletech.apworld"
+
+[versions]
+"0.1.1" = {}

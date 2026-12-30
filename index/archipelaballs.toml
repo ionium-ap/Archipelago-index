@@ -1,0 +1,6 @@
+name = "Archipelaballs"
+home = "https://discord.com/channels/731205301247803413/1520698911944216606"
+default_url = "https://github.com/StellatedCUBE/Archipelaballs/releases/download/v{{version}}/archipelaballs.apworld"
+
+[versions]
+"1.1.0" = {}

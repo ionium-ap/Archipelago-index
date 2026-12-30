@@ -1,0 +1,25 @@
+meta_description: >-
+  Steers the fuzz away from the three option combinations drdr rejects with an
+  OptionError in generate_early (__init__.py), so fewer generations are ignored.
+  Originally written for v2.0.1, and the line number references point to that
+  apworld.
+Dead Rising Deluxe Remaster:
+  fuzz_constraints:
+    # __init__.py:269 -- item_sanity cannot be combined with spitter_only.
+    - option: item_sanity
+      if_value: 'true'
+      then: { spitter_only: 'false' }
+    # __init__.py:363 -- kill_sanity at the genocide tier needs the host's
+    # killsanity_genocide_allowed, which the CI does not set. The tier is
+    # genocide when chosen, and always under the Zombie Genocider goal (:344).
+    - option: zombie_kill_tiers
+      if_value: genocide
+      then: { kill_sanity: 'false' }
+    - option: goal
+      if_value: zombie_genocider
+      then: { kill_sanity: 'false' }
+    # __init__.py:452 -- paired Door Locks with ScoopSanity needs the
+    # Rooftop/Warehouse doors left vanilla.
+    - option: door_locks
+      if_value: 'true'
+      then: { randomize_rooftop_service_hallway_doors: 'false' }
