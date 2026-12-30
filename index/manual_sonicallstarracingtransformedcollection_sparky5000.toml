@@ -1,0 +1,7 @@
+name = "Manual_SonicAllStarRacingTransformedCollection_Sparky5000"
+display_name = "Manual: Sonic and All Stars Racing Transformed Collection"
+home = "https://discordapp.com/channels/1097532591650910289/1502192715419357184"
+
+[versions]
+# https://discordapp.com/channels/1097532591650910289/1502192715419357184/1502192715419357184
+"1.0.1" = { url = "https://github.com/Sparky5000/SonicAllStarRacingTranformedManualAP/releases/download/v1.0.1/manual_sonicallstarracingtransformedcollection_sparky5000.apworld" }
