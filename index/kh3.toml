@@ -1,0 +1,10 @@
+name = "Kingdom Hearts III"
+home = "https://github.com/ashandarei/KH3APWorld"
+default_url = "https://github.com/ashandarei/KH3APWorld/releases/download/{{version}}/kh3.apworld"
+disabled = true
+
+[releases]
+"2.3.3" = { min_ap_version = "0.6.8" }
+
+[base.">=0.6.8"]
+disabled = false
