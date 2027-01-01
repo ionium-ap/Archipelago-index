@@ -3,4 +3,4 @@ home = "https://discord.com/channels/731205301247803413/1334988609249345567"
 default_url = "https://github.com/pkolb-dev/Archipelago/releases/download/{{version}}/legend_of_dragoon.apworld"
 
 [versions]
-"2.1.0" = {}
+"2.1.1" = {}
